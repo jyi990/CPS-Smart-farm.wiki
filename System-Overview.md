@@ -1,6 +1,6 @@
 # Goal
 
-![CPS Goal](https://github.com/jyi990/CPS-Smart-farm/assets/78681134/7e9dc3c5-b968-450d-ab5b-6a045034851b)
+![CPS Goal](https://github.com/jyi990/CPS-Smart-farm/assets/78681134/28c1bffd-d1b3-49ae-a542-d978336b0479)
 
 - Implement Smart Farm using CPS(Cyber Physical System)
 - Using Mobius, &Cube for connecting Cyber and Physical world
